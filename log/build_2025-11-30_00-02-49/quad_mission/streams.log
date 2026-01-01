@@ -1,0 +1,21 @@
+[0.668s] Invoking command in '/home/piyush/Piyush/ANTIGRAVITY/3/src/quad_mission': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/piyush/Piyush/ANTIGRAVITY/3/build/quad_mission/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/piyush/Piyush/ANTIGRAVITY/3/install/quad_mission/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/quad_mission build --build-base /home/piyush/Piyush/ANTIGRAVITY/3/build/quad_mission/build install --record /home/piyush/Piyush/ANTIGRAVITY/3/build/quad_mission/install.log --single-version-externally-managed install_data
+[0.875s] running egg_info
+[0.890s] writing ../../build/quad_mission/quad_mission.egg-info/PKG-INFO
+[0.890s] writing dependency_links to ../../build/quad_mission/quad_mission.egg-info/dependency_links.txt
+[0.890s] writing entry points to ../../build/quad_mission/quad_mission.egg-info/entry_points.txt
+[0.891s] writing requirements to ../../build/quad_mission/quad_mission.egg-info/requires.txt
+[0.891s] writing top-level names to ../../build/quad_mission/quad_mission.egg-info/top_level.txt
+[0.922s] reading manifest file '../../build/quad_mission/quad_mission.egg-info/SOURCES.txt'
+[0.923s] writing manifest file '../../build/quad_mission/quad_mission.egg-info/SOURCES.txt'
+[0.923s] running build
+[0.923s] running build_py
+[0.923s] running install
+[0.928s] running install_lib
+[0.944s] running install_data
+[0.944s] running install_egg_info
+[0.961s] removing '/home/piyush/Piyush/ANTIGRAVITY/3/install/quad_mission/lib/python3.12/site-packages/quad_mission-0.0.0-py3.12.egg-info' (and everything under it)
+[0.961s] Copying ../../build/quad_mission/quad_mission.egg-info to /home/piyush/Piyush/ANTIGRAVITY/3/install/quad_mission/lib/python3.12/site-packages/quad_mission-0.0.0-py3.12.egg-info
+[0.962s] running install_scripts
+[1.071s] Installing quad_mission_node script to /home/piyush/Piyush/ANTIGRAVITY/3/install/quad_mission/lib/quad_mission
+[1.071s] writing list of installed files to '/home/piyush/Piyush/ANTIGRAVITY/3/build/quad_mission/install.log'
+[1.095s] Invoked command in '/home/piyush/Piyush/ANTIGRAVITY/3/src/quad_mission' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/piyush/Piyush/ANTIGRAVITY/3/build/quad_mission/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/piyush/Piyush/ANTIGRAVITY/3/install/quad_mission/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/quad_mission build --build-base /home/piyush/Piyush/ANTIGRAVITY/3/build/quad_mission/build install --record /home/piyush/Piyush/ANTIGRAVITY/3/build/quad_mission/install.log --single-version-externally-managed install_data

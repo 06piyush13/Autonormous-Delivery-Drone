@@ -1,0 +1,64 @@
+[0.337s] Invoking command in '/home/piyush/Piyush/ANTIGRAVITY/3/build/simple_quadcopter': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/piyush/Piyush/ANTIGRAVITY/3/install/quad_mission:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/piyush/Piyush/ANTIGRAVITY/3/src/simple_quadcopter -DCMAKE_INSTALL_PREFIX=/home/piyush/Piyush/ANTIGRAVITY/3/install/simple_quadcopter
+[0.517s] -- The C compiler identification is GNU 13.3.0
+[0.667s] -- The CXX compiler identification is GNU 13.3.0
+[0.705s] -- Detecting C compiler ABI info
+[0.900s] -- Detecting C compiler ABI info - done
+[0.916s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.917s] -- Detecting C compile features
+[0.918s] -- Detecting C compile features - done
+[0.942s] -- Detecting CXX compiler ABI info
+[1.138s] -- Detecting CXX compiler ABI info - done
+[1.155s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[1.155s] -- Detecting CXX compile features
+[1.156s] -- Detecting CXX compile features - done
+[1.170s] -- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[1.421s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[1.641s] -- Found rclcpp: 28.1.13 (/opt/ros/jazzy/share/rclcpp/cmake)
+[1.746s] -- Found rosidl_generator_c: 4.6.6 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[1.780s] -- Found rosidl_generator_cpp: 4.6.6 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[1.816s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.858s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[2.017s] -- Found rmw_implementation_cmake: 7.3.2 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[2.026s] -- Found rmw_fastrtps_cpp: 8.4.3 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+[2.209s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.13")  
+[2.244s] -- Found FastRTPS: /opt/ros/jazzy/include (Required is at least version "2.13") 
+[2.283s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[2.433s] -- Found xacro: 2.1.1 (/opt/ros/jazzy/share/xacro/cmake)
+[2.440s] -- Found ament_lint_auto: 0.17.3 (/opt/ros/jazzy/share/ament_lint_auto/cmake)
+[2.629s] -- Added test 'flake8' to check Python code syntax and style conventions
+[2.629s] -- Configured 'flake8' exclude dirs and/or files: 
+[2.631s] -- Added test 'lint_cmake' to check CMake code style
+[2.633s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[2.636s] -- Added test 'xmllint' to check XML markup files
+[2.640s] -- Configuring done (2.3s)
+[2.652s] -- Generating done (0.0s)
+[2.654s] -- Build files have been written to: /home/piyush/Piyush/ANTIGRAVITY/3/build/simple_quadcopter
+[2.677s] Invoked command in '/home/piyush/Piyush/ANTIGRAVITY/3/build/simple_quadcopter' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/piyush/Piyush/ANTIGRAVITY/3/install/quad_mission:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/piyush/Piyush/ANTIGRAVITY/3/src/simple_quadcopter -DCMAKE_INSTALL_PREFIX=/home/piyush/Piyush/ANTIGRAVITY/3/install/simple_quadcopter
+[2.686s] Invoking command in '/home/piyush/Piyush/ANTIGRAVITY/3/build/simple_quadcopter': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/piyush/Piyush/ANTIGRAVITY/3/install/quad_mission:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/piyush/Piyush/ANTIGRAVITY/3/build/simple_quadcopter -- -j16 -l16
+[2.766s] Invoked command in '/home/piyush/Piyush/ANTIGRAVITY/3/build/simple_quadcopter' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/piyush/Piyush/ANTIGRAVITY/3/install/quad_mission:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/piyush/Piyush/ANTIGRAVITY/3/build/simple_quadcopter -- -j16 -l16
+[2.786s] Invoking command in '/home/piyush/Piyush/ANTIGRAVITY/3/build/simple_quadcopter': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/piyush/Piyush/ANTIGRAVITY/3/install/quad_mission:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/piyush/Piyush/ANTIGRAVITY/3/build/simple_quadcopter
+[2.799s] -- Install configuration: ""
+[2.800s] -- Installing: /home/piyush/Piyush/ANTIGRAVITY/3/install/simple_quadcopter/share/simple_quadcopter/launch
+[2.800s] -- Installing: /home/piyush/Piyush/ANTIGRAVITY/3/install/simple_quadcopter/share/simple_quadcopter/launch/simple_quadcopter.launch.py
+[2.800s] -- Installing: /home/piyush/Piyush/ANTIGRAVITY/3/install/simple_quadcopter/share/simple_quadcopter/models
+[2.801s] -- Installing: /home/piyush/Piyush/ANTIGRAVITY/3/install/simple_quadcopter/share/simple_quadcopter/models/simple_quadcopter
+[2.801s] -- Installing: /home/piyush/Piyush/ANTIGRAVITY/3/install/simple_quadcopter/share/simple_quadcopter/models/simple_quadcopter/model.sdf
+[2.803s] -- Installing: /home/piyush/Piyush/ANTIGRAVITY/3/install/simple_quadcopter/share/simple_quadcopter/models/simple_quadcopter/model.config
+[2.803s] -- Installing: /home/piyush/Piyush/ANTIGRAVITY/3/install/simple_quadcopter/share/simple_quadcopter/worlds
+[2.803s] -- Installing: /home/piyush/Piyush/ANTIGRAVITY/3/install/simple_quadcopter/share/simple_quadcopter/worlds/default.sdf
+[2.804s] -- Installing: /home/piyush/Piyush/ANTIGRAVITY/3/install/simple_quadcopter/share/ament_index/resource_index/package_run_dependencies/simple_quadcopter
+[2.805s] -- Installing: /home/piyush/Piyush/ANTIGRAVITY/3/install/simple_quadcopter/share/ament_index/resource_index/parent_prefix_path/simple_quadcopter
+[2.805s] -- Installing: /home/piyush/Piyush/ANTIGRAVITY/3/install/simple_quadcopter/share/simple_quadcopter/environment/ament_prefix_path.sh
+[2.806s] -- Installing: /home/piyush/Piyush/ANTIGRAVITY/3/install/simple_quadcopter/share/simple_quadcopter/environment/ament_prefix_path.dsv
+[2.806s] -- Installing: /home/piyush/Piyush/ANTIGRAVITY/3/install/simple_quadcopter/share/simple_quadcopter/environment/path.sh
+[2.807s] -- Installing: /home/piyush/Piyush/ANTIGRAVITY/3/install/simple_quadcopter/share/simple_quadcopter/environment/path.dsv
+[2.808s] -- Installing: /home/piyush/Piyush/ANTIGRAVITY/3/install/simple_quadcopter/share/simple_quadcopter/local_setup.bash
+[2.808s] -- Installing: /home/piyush/Piyush/ANTIGRAVITY/3/install/simple_quadcopter/share/simple_quadcopter/local_setup.sh
+[2.808s] -- Installing: /home/piyush/Piyush/ANTIGRAVITY/3/install/simple_quadcopter/share/simple_quadcopter/local_setup.zsh
+[2.810s] -- Installing: /home/piyush/Piyush/ANTIGRAVITY/3/install/simple_quadcopter/share/simple_quadcopter/local_setup.dsv
+[2.810s] -- Installing: /home/piyush/Piyush/ANTIGRAVITY/3/install/simple_quadcopter/share/simple_quadcopter/package.dsv
+[2.810s] -- Installing: /home/piyush/Piyush/ANTIGRAVITY/3/install/simple_quadcopter/share/ament_index/resource_index/packages/simple_quadcopter
+[2.811s] -- Installing: /home/piyush/Piyush/ANTIGRAVITY/3/install/simple_quadcopter/share/simple_quadcopter/cmake/simple_quadcopterConfig.cmake
+[2.811s] -- Installing: /home/piyush/Piyush/ANTIGRAVITY/3/install/simple_quadcopter/share/simple_quadcopter/cmake/simple_quadcopterConfig-version.cmake
+[2.812s] -- Installing: /home/piyush/Piyush/ANTIGRAVITY/3/install/simple_quadcopter/share/simple_quadcopter/package.xml
+[2.816s] Invoked command in '/home/piyush/Piyush/ANTIGRAVITY/3/build/simple_quadcopter' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/piyush/Piyush/ANTIGRAVITY/3/install/quad_mission:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/piyush/Piyush/ANTIGRAVITY/3/build/simple_quadcopter

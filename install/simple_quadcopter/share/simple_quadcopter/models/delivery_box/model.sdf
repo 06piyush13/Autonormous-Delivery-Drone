@@ -1,0 +1,88 @@
+<?xml version="1.0" ?>
+<sdf version="1.6">
+  <model name="delivery_box">
+    <link name="parcel_link">
+      <inertial>
+        <mass>0.5</mass>
+        <inertia>
+          <ixx>0.00416</ixx>
+          <ixy>0</ixy>
+          <ixz>0</ixz>
+          <iyy>0.00416</iyy>
+          <iyz>0</iyz>
+          <izz>0.00416</izz>
+        </inertia>
+      </inertial>
+      <collision name="collision">
+        <geometry>
+          <box>
+            <size>0.25 0.25 0.20</size>
+          </box>
+        </geometry>
+      </collision>
+      
+      <!-- Main Cardboard Box -->
+      <visual name="visual_cardboard">
+        <geometry>
+          <box>
+            <size>0.25 0.25 0.20</size>
+          </box>
+        </geometry>
+        <material>
+          <diffuse>1.0 1.0 1.0</diffuse>
+          <specular>0.1 0.1 0.1</specular>
+          <pbr>
+            <metal>
+              <albedo_map>materials/textures/cardboard.png</albedo_map>
+            </metal>
+          </pbr>
+        </material>
+      </visual>
+
+      <!-- Tape Strip (Lighter strip on top) -->
+      <visual name="visual_tape">
+        <pose>0 0 0.1005 0 0 0</pose>
+        <geometry>
+          <plane>
+            <normal>0 0 1</normal>
+            <size>0.25 0.05</size>
+          </plane>
+        </geometry>
+        <material>
+          <diffuse>0.8 0.7 0.5 0.8</diffuse> <!-- Lighter brown/tan, slightly transparent -->
+          <specular>0.3 0.3 0.3</specular>
+        </material>
+      </visual>
+
+      <!-- Shipping Label -->
+      <visual name="visual_label">
+        <pose>0 0.05 0.101 0 0 0</pose> <!-- Offset slightly to not overlap tape perfectly -->
+        <geometry>
+          <plane>
+            <normal>0 0 1</normal>
+            <size>0.12 0.08</size>
+          </plane>
+        </geometry>
+        <material>
+          <diffuse>1.0 1.0 1.0</diffuse>
+          <specular>0.2 0.2 0.2</specular>
+          <pbr>
+            <metal>
+              <albedo_map>materials/textures/label.png</albedo_map>
+            </metal>
+          </pbr>
+        </material>
+      </visual>
+    </link>
+    
+    <!-- Pose Publisher for ROS 2 Bridge -->
+    <plugin
+      filename="gz-sim-pose-publisher-system"
+      name="gz::sim::systems::PosePublisher">
+      <publish_link_pose>false</publish_link_pose>
+      <use_pose_vector_msg>false</use_pose_vector_msg>
+      <static_publisher>false</static_publisher>
+      <static_update_frequency>10</static_update_frequency>
+    </plugin>
+  </model>
+</sdf>

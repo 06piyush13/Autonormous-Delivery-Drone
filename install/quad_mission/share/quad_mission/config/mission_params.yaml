@@ -1,0 +1,22 @@
+/**:
+  ros__parameters:
+    # PD Controller Gains
+    kp_xy: 1.0
+    kd_xy: 0.5
+    kp_z: 1.0
+    kd_z: 0.5
+
+    # Limits
+    max_vel_xy: 1.0
+    max_vel_z: 0.5
+    max_acc_xy: 0.5
+    max_acc_z: 0.25
+
+    # Mission Settings
+    cruise_altitude: 2.0
+    takeoff_height: 2.0
+    land_height: 1.1  # Height of box + small offset
+    
+    # Tolerances
+    tolerance_pos: 0.1
+    tolerance_vel: 0.05

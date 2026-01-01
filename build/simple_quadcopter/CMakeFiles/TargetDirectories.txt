@@ -1,0 +1,9 @@
+/home/piyush/Piyush/ANTIGRAVITY/3/build/simple_quadcopter/CMakeFiles/uninstall.dir
+/home/piyush/Piyush/ANTIGRAVITY/3/build/simple_quadcopter/CMakeFiles/simple_quadcopter_uninstall.dir
+/home/piyush/Piyush/ANTIGRAVITY/3/build/simple_quadcopter/CMakeFiles/test.dir
+/home/piyush/Piyush/ANTIGRAVITY/3/build/simple_quadcopter/CMakeFiles/edit_cache.dir
+/home/piyush/Piyush/ANTIGRAVITY/3/build/simple_quadcopter/CMakeFiles/rebuild_cache.dir
+/home/piyush/Piyush/ANTIGRAVITY/3/build/simple_quadcopter/CMakeFiles/list_install_components.dir
+/home/piyush/Piyush/ANTIGRAVITY/3/build/simple_quadcopter/CMakeFiles/install.dir
+/home/piyush/Piyush/ANTIGRAVITY/3/build/simple_quadcopter/CMakeFiles/install/local.dir
+/home/piyush/Piyush/ANTIGRAVITY/3/build/simple_quadcopter/CMakeFiles/install/strip.dir

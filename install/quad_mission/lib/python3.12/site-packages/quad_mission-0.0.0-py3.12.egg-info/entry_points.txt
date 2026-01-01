@@ -1,0 +1,2 @@
+[console_scripts]
+quad_mission_node = quad_mission.quad_mission_node:main
